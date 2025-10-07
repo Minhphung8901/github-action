@@ -1,0 +1,10 @@
+name: First Workflow
+on: workflow_dispatch
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Print Greeting
+        run: echo "Starting Github Workflow!"
+      - name: Print Ending
+        run: echo "Finishing Github Workflow!"
